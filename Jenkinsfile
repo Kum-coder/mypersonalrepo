@@ -19,7 +19,7 @@ pipeline {
 
         stage('Test') {
             steps {
-                echo 'Testing Application'
+                sh 'cat kumar.txt'
                 echo 'All Tests Passed'
             }
         }

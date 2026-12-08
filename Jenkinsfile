@@ -6,7 +6,7 @@ pipeline {
 
         stage('Welcome') {
             steps {
-                echo 'Welcome to Jenkins Pipeline'
+                echo 'Welcome to Jenkins Pipeline
             }
         }
 

@@ -20,6 +20,7 @@ pipeline {
         stage('Test') {
             steps {
                 sh 'cat kumar.txt'
+                sh 'cat abhi.txt'
                 echo 'All Tests Passed'
             }
         }
